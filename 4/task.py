@@ -4,8 +4,7 @@ from itertools import permutations
 lines_old = []
 
 with open("data.txt", encoding="UTF-8") as f:
-    for line in f:
-        lines_old.append(line.strip())
+    lines = [line.strip() for line in f]
 
 lines = ["".join(lines_old)]
 

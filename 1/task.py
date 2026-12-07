@@ -3,8 +3,7 @@ from collections import Counter
 lines = []
 
 with open("data.txt") as f:
-    for line in f:
-        lines.append(int(line.strip()))
+    lines = [int(line.strip()) for line in f]
 
 counts = Counter(lines)
 most_common = counts.most_common()

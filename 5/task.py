@@ -3,8 +3,7 @@ from dataclasses import dataclass
 lines = []
 
 with open("data.txt", encoding="UTF-8") as f:
-    for line in f:
-        lines.append(line.strip())
+    lines = [line.strip() for line in f]
 
 # print(len(lines))
 
